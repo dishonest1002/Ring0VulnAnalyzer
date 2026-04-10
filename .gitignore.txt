@@ -1,5 +1,6 @@
 .vs/
 *.user
+*.filters
 Debug/
 Release/
 x64/
