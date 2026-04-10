@@ -6,7 +6,7 @@
 
 A Windows kernel-mode driver and user-mode diagnostic client designed to detect advanced rootkit activity, Direct Kernel Object Manipulation (DKOM), and suspicious memory patterns in loaded kernel modules.
 
-*(Insert screenshot of terminal output here later)*
+![Console Scanner Output](Assets/console.png)
 
 ## 🔍 Core Features
 
@@ -59,6 +59,18 @@ Currently, it performs three primary heuristic checks:
    ```cmd
    client.exe
    ```
+## 🐛 WinDbg & Troubleshooting
+
+During development, aggressive scanning of loaded modules triggered a `PAGE_FAULT_IN_NONPAGED_AREA` (Bug Check 0x50) BSOD. 
+
+This occurred because the driver attempted to read paged-out memory segments while parsing PE headers. Analyzed the memory dump in WinDbg and fixed the issue by implementing safe memory probing using `MmCopyMemory` inside an exception handler (`__try / __except`).
+
+![WinDbg Setup](Assets/windbg1.png)
+
+![WinDbg Trace](Assets/windbg2.png)
+
+![WinDbg Fix](Assets/windbg3.png)
+
 
 ## 📜 Disclaimer
 This project is developed for educational and portfolio purposes to demonstrate kernel-mode programming, memory management, and defensive security concepts. Do not use on production systems.
