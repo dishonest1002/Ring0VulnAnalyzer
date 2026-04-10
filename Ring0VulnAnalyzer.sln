@@ -1,0 +1,45 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36908.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Ring0VulnAnalyzer", "Ring0VulnAnalyzer\Ring0VulnAnalyzer.vcxproj", "{058609CF-C965-83D8-79C7-4C045629DBB2}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "client", "client\client.vcxproj", "{4B69A09E-EF51-47D0-8FE1-486CF210085B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|ARM64 = Debug|ARM64
+		Debug|x64 = Debug|x64
+		Release|ARM64 = Release|ARM64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{058609CF-C965-83D8-79C7-4C045629DBB2}.Debug|ARM64.ActiveCfg = Debug|ARM64
+		{058609CF-C965-83D8-79C7-4C045629DBB2}.Debug|ARM64.Build.0 = Debug|ARM64
+		{058609CF-C965-83D8-79C7-4C045629DBB2}.Debug|ARM64.Deploy.0 = Debug|ARM64
+		{058609CF-C965-83D8-79C7-4C045629DBB2}.Debug|x64.ActiveCfg = Debug|x64
+		{058609CF-C965-83D8-79C7-4C045629DBB2}.Debug|x64.Build.0 = Debug|x64
+		{058609CF-C965-83D8-79C7-4C045629DBB2}.Debug|x64.Deploy.0 = Debug|x64
+		{058609CF-C965-83D8-79C7-4C045629DBB2}.Release|ARM64.ActiveCfg = Release|ARM64
+		{058609CF-C965-83D8-79C7-4C045629DBB2}.Release|ARM64.Build.0 = Release|ARM64
+		{058609CF-C965-83D8-79C7-4C045629DBB2}.Release|ARM64.Deploy.0 = Release|ARM64
+		{058609CF-C965-83D8-79C7-4C045629DBB2}.Release|x64.ActiveCfg = Release|x64
+		{058609CF-C965-83D8-79C7-4C045629DBB2}.Release|x64.Build.0 = Release|x64
+		{058609CF-C965-83D8-79C7-4C045629DBB2}.Release|x64.Deploy.0 = Release|x64
+		{4B69A09E-EF51-47D0-8FE1-486CF210085B}.Debug|ARM64.ActiveCfg = Debug|x64
+		{4B69A09E-EF51-47D0-8FE1-486CF210085B}.Debug|ARM64.Build.0 = Debug|x64
+		{4B69A09E-EF51-47D0-8FE1-486CF210085B}.Debug|x64.ActiveCfg = Debug|x64
+		{4B69A09E-EF51-47D0-8FE1-486CF210085B}.Debug|x64.Build.0 = Debug|x64
+		{4B69A09E-EF51-47D0-8FE1-486CF210085B}.Release|ARM64.ActiveCfg = Release|x64
+		{4B69A09E-EF51-47D0-8FE1-486CF210085B}.Release|ARM64.Build.0 = Release|x64
+		{4B69A09E-EF51-47D0-8FE1-486CF210085B}.Release|x64.ActiveCfg = Release|x64
+		{4B69A09E-EF51-47D0-8FE1-486CF210085B}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8DFEA764-2D45-49BA-808B-70832DEC8C54}
+	EndGlobalSection
+EndGlobal
